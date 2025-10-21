@@ -72,74 +72,56 @@ College of Engineering, Design and Physical Sciences
 ---
 ## Presentation content (slide allocation and brief)
 
-1. A Day-to-Day Perspective (Kit)
-   - Main activities: store opening, replenishment, customer service, store closing.
-   - Peak management: increase temporary staff and open all tills during peak periods.
-   - Online picking vs in-store service: staff are zoned between online picking and front-of-store service with a floor supervisor coordinating.
-   - Immediate KPIs: sales, queue times, labour utilisation, waste percentage.
+1. **Daily Operations (Kit)**
+   - Store opening and closing
+   - Stock replenishment
+   - Customer service
+   - Peak times: add more staff and open all tills
+   - Staff work between online orders and in-store service
+   - Key metrics: sales, queue times, staff efficiency, waste
 
-   ---
+2. **Short-term Goals - 1-3 years (Kit)**
+   - Smart staff scheduling software
+   - Better inventory management
+   - Store layout improvements
+   - Test new technology like self-checkout
 
+3. **Long-term Goals - up to 10 years (Siddique)**
+   - Full automation of warehouse operations
+   - AI-powered demand forecasting
+   - Sustainable packaging and zero waste stores
+   - Electric delivery fleet
+   - Smart store technology integration
 
-2. Short to Medium-Term Goals — 12 months to 3 years (Kit)
-   - Intelligent rostering: introduce analytics software to reduce queue times and improve dynamic staff allocation.
-   - Inventory policy changes: increase safety stock for high-turn SKUs and strengthen fresh-goods loss controls.
-   - Minor store layout adjustments: reorganise back-of-store areas to speed replenishment.
-   - Pilot technologies: trial self-service kiosks and handheld scanners to increase service speed.
+4. **Strategy (Providence)**
+   - "Every Little Helps" customer focus
+   - Digital transformation and online growth
+   - Sustainability and environmental goals
+   - Cost reduction through efficiency
+   - Market expansion and innovation
 
-   ---
+5. **Planning and Supply Chain (Mehmet & Soroush)**
+   - Just-in-time inventory management
+   - Cross-docking distribution centers
+   - RFID technology for tracking
+   - Continuous replenishment systems
+   - Lean Six Sigma quality control
 
-3. Long-Term Goals — up to 10 years (Siddique)
-  
+6. **Business Environment 2025 (Siddique)**
+   - Economic challenges and inflation
+   - Brexit impact on supply chains
+   - Climate change regulations
+   - Digital transformation trends
+   - Consumer behavior changes
 
-   ---
-
-4. Strategy and Operationalisation (Providence)
-   
-   ---
-
-5. Planning, Control, Capacity and Supply Chain (Mehmet & Soroush)
-
-
-   ---
-
-6. Wider Environment — 2025 (Siddique)
-
-
-   ---
-
-7. Market Structure and Competitors (Providence)
-
-   ---
+7. **Market and Competitors (Providence)**
+   - Main competitors: Sainsbury's, Asda, Morrisons
+   - Online competition: Amazon, Ocado
+   - Price wars and market share
+   - Customer loyalty programs
+   - Innovation in retail technology
 
 References
 - Carré, F., Tilly, C., Benner, C., & Mason, S. (2020). Change and uncertainty, not apocalypse: Technological change and store-based retail. University of California eScholarship.
 
 ---
-
-Group assignment details and slide allocation
-- MN5502 — Group research and presentation — 21 October 2025.
-- Each group prepares a 15-minute presentation plus Q&A covering:
-  - Day-to-day operations (Kit)
-  - Short to medium-term goals (12 months–3 years) (Kit)
-  - Long-term goals (up to 10 years) (Siddique)
-  - Strategy and how it is operationalised (Providence)
-  - Planning, control, capacity, supply chain (Mehmet & Soroush)
-  - Wider environment (2025) economic and political factors (Siddique)
-  - Market structure and competitors (Providence)
-  - Operations flow diagram / micro-operations
-
-You are the Operations Manager (and team) for:
-- Sainsbury’s Uxbridge
-- Brunel University
-- Stagecoach
-- Ryan Air
-- Amazon Web services (cloud computing only)
- - Other 
-
-This is a piece of group work, so tasks need to be split between you. A spokesperson can be selected to present, all group members need to contribute.
-
-
-Notes
-- This is group work: split tasks, prepare supporting data, and nominate a spokesperson for presentation.
-- Remove emojis for an academic tone; maintain concise, evidence-based slides.
